@@ -18,6 +18,7 @@ The [Arazzo](https://www.openapis.org/arazzo)  Specification is a community-driv
 Built on OpenAPI.
 * [itarazzo](https://github.com/leidenheit/itarazzo-library)![Stars](https://img.shields.io/github/stars/leidenheit/itarazzo-library.svg) - Library to parse, validate and execute an Arazzo specification.
 - [Redocly CLI](https://redocly.com/docs/cli) - An open-source tool for OpenAPI tasks like linting, enhancement, and bundling, with [Arazzo linting support](https://redocly.com/docs/cli/guides/lint-arazzo).
+- [RapiFlow](https://flow.rapidocui.com/)![Stars](https://img.shields.io/github/stars/rapi-doc/RapiDoc.svg) - Web component and CLI that draw Arazzo workflows as diagrams next to an API reference, run them in the browser against the API or a mock, validate Arazzo 1.0 and 1.1 documents, and run workflows as API tests in CI with JUnit, CTRF and HAR reports.
 
 ## Resources
 
